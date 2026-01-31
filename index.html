@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sinta Uli Sitorus - Raja Lucu Internet</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Comic Sans MS', 'Arial Black', sans-serif;
+            background: linear-gradient(45deg, #ff6b9d, #c06c84, #6c5ce7, #a29bfe, #fd79a8);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        @keyframes gradient {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            border: 5px dashed #ff6b9d;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .title {
+            font-size: 48px;
+            color: #6c5ce7;
+            text-shadow: 3px 3px 0px #ff6b9d, 6px 6px 0px #a29bfe;
+            margin-bottom: 20px;
+            animation: spin 3s linear infinite;
+            display: inline-block;
+        }
+
+        @keyframes spin {
+
+            0%,
+            100% {
+                transform: rotate(0deg);
+            }
+
+            25% {
+                transform: rotate(-5deg);
+            }
+
+            75% {
+                transform: rotate(5deg);
+            }
+        }
+
+        .subtitle {
+            font-size: 24px;
+            color: #fd79a8;
+            margin-bottom: 30px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .image-container {
+            margin: 30px 0;
+            position: relative;
+            display: inline-block;
+        }
+
+        .profile-img {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            border: 8px solid #ff6b9d;
+            box-shadow: 0 0 30px #6c5ce7, 0 0 60px #a29bfe;
+            animation: glow 2s ease-in-out infinite;
+            object-fit: cover;
+        }
+
+        @keyframes glow {
+
+            0%,
+            100% {
+                box-shadow: 0 0 30px #6c5ce7, 0 0 60px #a29bfe;
+            }
+
+            50% {
+                box-shadow: 0 0 40px #ff6b9d, 0 0 80px #fd79a8;
+            }
+        }
+
+        .emoji-float {
+            position: absolute;
+            font-size: 40px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .emoji-float:nth-child(1) {
+            top: -20px;
+            left: -20px;
+            animation-delay: 0s;
+        }
+
+        .emoji-float:nth-child(2) {
+            top: -20px;
+            right: -20px;
+            animation-delay: 0.5s;
+        }
+
+        .emoji-float:nth-child(3) {
+            bottom: -20px;
+            left: -20px;
+            animation-delay: 1s;
+        }
+
+        .emoji-float:nth-child(4) {
+            bottom: -20px;
+            right: -20px;
+            animation-delay: 1.5s;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-20px) rotate(10deg);
+            }
+        }
+
+        .description {
+            font-size: 18px;
+            color: #2d3436;
+            margin: 30px 0;
+            line-height: 1.8;
+            background: linear-gradient(90deg, #fff5e6, #ffe6f0);
+            padding: 20px;
+            border-radius: 15px;
+            border-left: 5px solid #ff6b9d;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        .stat-box {
+            background: linear-gradient(135deg, #fd79a8, #ff6b9d);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 10px;
+            min-width: 120px;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(253, 121, 168, 0.4);
+            transform: skew(-5deg);
+        }
+
+        .stat-box:hover {
+            transform: skew(-5deg) scale(1.1);
+            transition: 0.3s;
+        }
+
+        .stat-number {
+            font-size: 32px;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        .buttons {
+            margin-top: 30px;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(108, 92, 231, 0.4);
+            font-family: 'Comic Sans MS', sans-serif;
+            letter-spacing: 1px;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 10px 25px rgba(108, 92, 231, 0.6);
+        }
+
+        .btn:active {
+            transform: translateY(-1px);
+        }
+
+        .fun-text {
+            font-size: 20px;
+            margin-top: 30px;
+            color: #fd79a8;
+            font-weight: bold;
+            animation: blink 1.5s infinite;
+        }
+
+        @keyframes blink {
+
+            0%,
+            50%,
+            100% {
+                opacity: 1;
+            }
+
+            25%,
+            75% {
+                opacity: 0.5;
+            }
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #636e72;
+            font-style: italic;
+        }
+
+        .rainbow-text {
+            background: linear-gradient(90deg, #ff6b9d, #6c5ce7, #a29bfe, #ff6b9d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 28px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .sticker {
+            position: fixed;
+            font-size: 50px;
+            animation: rotate 4s linear infinite;
+            pointer-events: none;
+        }
+
+        .sticker-1 {
+            top: 10%;
+            left: 5%;
+            animation-delay: 0s;
+        }
+
+        .sticker-2 {
+            top: 20%;
+            right: 8%;
+            animation-delay: 1s;
+        }
+
+        .sticker-3 {
+            bottom: 15%;
+            left: 8%;
+            animation-delay: 2s;
+        }
+
+        .sticker-4 {
+            bottom: 10%;
+            right: 5%;
+            animation-delay: 3s;
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg) translateX(5px);
+            }
+
+            to {
+                transform: rotate(360deg) translateX(5px);
+            }
+        }
+
+        /* Custom Modal Styles */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            display: none;
+            /* Hidden by default */
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            backdrop-filter: blur(5px);
+        }
+
+        .modal-content {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            max-width: 400px;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 4px solid #ff6b9d;
+            animation: popIn 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+
+        @keyframes popIn {
+            0% {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .modal-title {
+            font-size: 24px;
+            color: #6c5ce7;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .modal-text {
+            font-size: 18px;
+            color: #2d3436;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        .modal-btn {
+            background: #fd79a8;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            font-family: inherit;
+            transition: transform 0.2s;
+        }
+
+        .modal-btn:hover {
+            transform: scale(1.1);
+            background: #e84393;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="sticker sticker-1">😂</div>
+    <div class="sticker sticker-2">🎉</div>
+    <div class="sticker sticker-3">✨</div>
+    <div class="sticker sticker-4">😆</div>
+
+    <!-- Custom Modal Markup -->
+    <div class="modal-overlay" id="customModal">
+        <div class="modal-content">
+            <div class="modal-title" id="modalTitle">Judul Pesan</div>
+            <div class="modal-text" id="modalText">Isi pesan di sini...</div>
+            <button class="modal-btn" onclick="closeModal()">Siap Bos! 👍</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1 class="title">🌟 SINTA ULI SITORUS 🌟</h1>
+
+        <div class="subtitle">Raja Lucu Internet 👑</div>
+
+        <div class="rainbow-text">✨ Hidup Hanya Sekali, Tapi Tertawa Selamanya! ✨</div>
+
+        <div class="image-container">
+            <img src="image.png" alt="Sinta Uli Sitorus - Putri Meme" class="profile-img">
+            <div class="emoji-float">😂</div>
+            <div class="emoji-float">🎪</div>
+            <div class="emoji-float">🎭</div>
+            <div class="emoji-float">🌈</div>
+        </div>
+
+        <div class="description">
+            "Nama saya Sinta Uli Sitorus, dan saya adalah guru yang afhli dalam seni ketawa yang mengguncang perut. Hobi
+            saya termasuk membuat orang tersenyum, menari dengan gaya yang tidak perlu ditonton, dan bercerita di tengah
+            malam yang membuatmu geleng-geleng kepala." 😂✨
+        </div>
+
+        <div class="stats">
+            <div class="stat-box">
+                <span class="stat-number">∞</span>
+                <span class="stat-label">Kelucuan</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Awesomeness</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-number">999</span>
+                <span class="stat-label">Senyum/Hari</span>
+            </div>
+        </div>
+
+        <div class="fun-text">
+            "Jangan pernah serius dalam hidup, karena yang serius hanya hutang!" 😄💰
+        </div>
+
+        <div class="buttons">
+            <button class="btn" onclick="showModal('Hahaha! 🤣', 'Klik me lagi aja~ Jangan bosen ya!')">Klik
+                Aku!</button>
+            <button class="btn"
+                onclick="showModal('Surprise! 🎉', 'Sekarang hidup lebih ceria~ Traktir aku baso dong! 🍜')">Minta
+                Kejutan!</button>
+            <button class="btn" onclick="toggleMusic()">Putar Musik Ceria ♪</button>
+        </div>
+
+        <div style="margin-top: 30px; font-size: 36px;">
+            😂🎪🎭🌈✨🎉😆🎨🎵🌟
+        </div>
+
+        <div class="footer">
+            <p>Dibuat dengan ❤️ dan banyak tawa untuk Sinta Uli Sitorus</p>
+            <p>"Senyum adalah bahasa universal kebahagiaan" 😊</p>
+        </div>
+    </div>
+
+    <script>
+        let musicPlaying = false;
+
+        // Custom Modal Functions
+        function showModal(title, text) {
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalText').innerText = text;
+            document.getElementById('customModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('customModal').style.display = 'none';
+        }
+
+        function toggleMusic() {
+            if (!musicPlaying) {
+                showModal('🎵 Musik Ceria Dimulai!', '*Lagu: "Sinta Uli Sitorus - Si Ratu Tawa"* 🎶\n\nLa la la la la~ ✨');
+                musicPlaying = true;
+            } else {
+                showModal('🎵 Musik Berhenti...', 'Sampai Nanti! Jangan rindu ya~ 😴');
+                musicPlaying = false;
+            }
+        }
+
+        // Easter Egg - Klik 5 kali pada gambar
+        let clickCount = 0;
+        const profileImg = document.querySelector('.profile-img');
+        profileImg.addEventListener('click', function () {
+            clickCount++;
+            if (clickCount === 5) {
+                showModal('🎊 SELAMAT! 🎊', 'Kamu Menemukan Easter Egg!\n\nSinta Uli Sitorus adalah: \n- Ratu Tawa 👑\n- Master Meme 🎭\n- Pembuat Senyum 😂\n- Legenda Internet 🌟\n\nKamu Keren! ✨');
+                clickCount = 0;
+            }
+        });
+
+        // Random Greeting
+        const greetings = [
+            { t: 'Halo Teman! 😊', m: 'Lagi apa? Jangan lupa senyum ya!' },
+            { t: 'Pengingat Harian! 😄', m: 'Jangan lupa untuk tersenyum hari ini!' },
+            { t: 'Pesta Dimulai! 🎉', m: 'Hidup adalah pesta, dan kamu diundang!' },
+            { t: 'Sapaan Spesial! 👋', m: 'Sinta Uli Sitorus menyapa mu!' },
+            { t: 'Info Kesehatan! 💊', m: 'Tertawa adalah obat terbaik dunia!' }
+        ];
+
+        window.addEventListener('load', function () {
+            const random = greetings[Math.floor(Math.random() * greetings.length)];
+            setTimeout(() => {
+                showModal(random.t, random.m);
+            }, 500);
+        });
+    </script>
+</body>
+
+</html>
