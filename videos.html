@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Konyol - Sinta Uli</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #ff6b6b; --secondary: #feca57; --accent: #48dbfb; --dark: #222f3e; --light: #c7ecee; }
+        * { margin:0; padding:0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--light); color: var(--dark); }
+        
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 1rem 5%; background: #ffffff; border-bottom: 3px solid var(--dark); position: sticky; top: 0; z-index: 1000; box-shadow: 5px 5px 0px rgba(0,0,0,0.1); }
+        .logo { font-family: 'Comic Neue', cursive; font-size: 1.8rem; font-weight: 700; color: var(--primary); text-decoration: none; text-shadow: 2px 2px 0px var(--dark); }
+        .nav-links { display: flex; gap: 20px; }
+        .nav-links a { text-decoration: none; color: var(--dark); font-weight: 700; padding: 5px 15px; border: 2px solid transparent; transition: 0.2s; border-radius: 10px; }
+        .nav-links a:hover, .nav-links a.active { background: var(--secondary); border: 2px solid var(--dark); box-shadow: 3px 3px 0px var(--dark); transform: translate(-2px, -2px); }
+
+        .container { max-width: 1000px; margin: 4rem auto; padding: 0 20px; }
+        h1 { font-family: 'Comic Neue', cursive; font-size: 3rem; text-align: center; margin-bottom: 3rem; text-shadow: 3px 3px 0px var(--primary); transform: rotate(-1deg); }
+        
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .video-card { background: white; padding: 1rem; border: 3px solid var(--dark); border-radius: 15px; box-shadow: 8px 8px 0px var(--dark); transition: 0.3s; }
+        .video-card:hover { transform: translateY(-5px); box-shadow: 12px 12px 0px var(--dark); }
+        
+        .video-frame { 
+            width: 100%; 
+            aspect-ratio: 16/9; 
+            background: #000; 
+            border: 2px solid var(--dark);
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-family: 'Comic Neue', cursive;
+            font-size: 1.5rem;
+        }
+        
+        .caption { text-align: center; font-weight: bold; font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Sinta Uli!</a>
+        <div class="nav-links">
+            <a href="index.html">Markas</a>
+            <a href="videos.html" class="active">Haha Hihi</a>
+            <a href="hobi.html">Kegabutan</a>
+            <a href="rahasia.html">Aib Foto</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Biskop Rakyat (Gratis Masuk)</h1>
+        
+        <div class="video-grid">
+            <div class="video-card">
+                <div class="video-frame">▶️ Video 1</div>
+                <div class="caption">Vlog Gabut: 24 Jam Bernapas</div>
+                <p style="text-align: center; font-size: 0.9rem; margin-top: 10px;">Durasi: Seumur Hidup</p>
+            </div>
+            <div class="video-card">
+                <div class="video-frame">▶️ Video 2</div>
+                <div class="caption">Tutorial Masak Air (Gagal)</div>
+                <p style="text-align: center; font-size: 0.9rem; margin-top: 10px;">Warning: Jangan dicoba di rumah</p>
+            </div>
+            <div class="video-card">
+                <div class="video-frame">▶️ Video 3</div>
+                <div class="caption">Cover Lagu (Suara Pas-pasan)</div>
+                <p style="text-align: center; font-size: 0.9rem; margin-top: 10px;">Disarankan pakai earplug</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

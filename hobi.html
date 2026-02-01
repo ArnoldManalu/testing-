@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobi Sinta - Sangat Produktif</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #1dd1a1; --secondary: #ff9f43; --dark: #222f3e; --light: #f7f1e3; }
+        * { margin:0; padding:0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--light); color: var(--dark); }
+        
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 1rem 5%; background: #ffffff; border-bottom: 3px solid var(--dark); position: sticky; top: 0; z-index: 1000; box-shadow: 5px 5px 0px rgba(0,0,0,0.1); }
+        .logo { font-family: 'Comic Neue', cursive; font-size: 1.8rem; font-weight: 700; color: var(--primary); text-decoration: none; text-shadow: 2px 2px 0px var(--dark); }
+        .nav-links { display: flex; gap: 20px; }
+        .nav-links a { text-decoration: none; color: var(--dark); font-weight: 700; padding: 5px 15px; border: 2px solid transparent; transition: 0.2s; border-radius: 10px; }
+        .nav-links a:hover, .nav-links a.active { background: var(--secondary); border: 2px solid var(--dark); box-shadow: 3px 3px 0px var(--dark); transform: translate(-2px, -2px); }
+
+        .container { max-width: 800px; margin: 4rem auto; padding: 0 20px; }
+        h1 { font-family: 'Comic Neue', cursive; font-size: 3rem; text-align: center; margin-bottom: 3rem; color: var(--dark); border-bottom: 5px solid var(--primary); display: inline-block; padding-bottom: 10px; }
+        
+        .hobby-list { display: flex; flex-direction: column; gap: 2rem; }
+        .hobby-item { background: white; border: 3px solid var(--dark); border-radius: 15px; padding: 2rem; display: flex; align-items: center; gap: 2rem; box-shadow: 8px 8px 0px var(--dark); transition: 0.3s; }
+        .hobby-item:hover { transform: scale(1.02); background: #fffa65; }
+        
+        .icon { font-size: 4rem; background: var(--light); width: 100px; height: 100px; display: flex; align-items: center; justify-content: center; border-radius: 50%; border: 3px solid var(--dark); }
+        
+        .details h2 { font-family: 'Comic Neue', cursive; font-size: 2rem; margin-bottom: 0.5rem; }
+        .progress-bar { width: 100%; height: 20px; background: #ddd; border: 2px solid var(--dark); border-radius: 10px; overflow: hidden; margin-top: 10px; }
+        .progress-fill { height: 100%; background: var(--secondary); }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Sinta Uli!</a>
+        <div class="nav-links">
+            <a href="index.html">Markas</a>
+            <a href="videos.html">Haha Hihi</a>
+            <a href="hobi.html" class="active">Kegabutan</a>
+            <a href="rahasia.html">Aib Foto</a>
+        </div>
+    </nav>
+
+    <div class="container" style="text-align: center;">
+        <h1>Kurikulum Vitae (Versi Gabut)</h1>
+        
+        <div class="hobby-list">
+            <div class="hobby-item">
+                <div class="icon">🛒</div>
+                <div class="details" style="text-align: left; width: 100%;">
+                    <h2>Scroll Shopee</h2>
+                    <p>Memasukkan barang ke keranjang tanpa pernah di-checkout.</p>
+                    <small>Tingkat Keahlian:</small>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 95%;"></div></div>
+                </div>
+            </div>
+
+            <div class="hobby-item">
+                <div class="icon">🥗</div>
+                <div class="details" style="text-align: left; width: 100%;">
+                    <h2>Diet Wacana</h2>
+                    <p>Merencanakan diet setiap malam, melanggarnya setiap pagi.</p>
+                    <small>Konsistensi:</small>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 100%; background: #ff6b6b;"></div></div>
+                </div>
+            </div>
+
+            <div class="hobby-item">
+                <div class="icon">🎮</div>
+                <div class="details" style="text-align: left; width: 100%;">
+                    <h2>Marah sama Game</h2>
+                    <p>Main game buat seneng-seneng ❌ Main game buat darah tinggi ✅</p>
+                    <small>Emosi:</small>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 85%; background: var(--primary);"></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
